@@ -8,7 +8,6 @@ from rich.console import Console
 from rich.panel import Panel
 
 console = Console()
-
 def get_network_interfaces():
     options = []
     try:
